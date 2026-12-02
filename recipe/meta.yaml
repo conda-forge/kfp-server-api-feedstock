@@ -1,5 +1,5 @@
 {% set name = "kfp-server-api" %}
-{% set version = "2.18.2" %}
+{% set version = "2.18.3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 07a1a971a1fe668d6b83c3a4e536bc7754d6dc041392d40bb444406170599374
+  sha256: 07a94f54ec04e839c559081fe688fdb64538614239978dc132d6caf43d3c6fee
 
 
 build:
